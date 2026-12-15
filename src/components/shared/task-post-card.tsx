@@ -196,14 +196,6 @@ export function TaskPostCard({
             >
               {category}
             </span>
-            <time
-              className={`text-[10px] uppercase tracking-[0.2em] ${visualVariant.muted}`}
-              dateTime={post.publishedAt ? new Date(post.publishedAt).toISOString() : undefined}
-            >
-              {post.publishedAt
-                ? new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
-                : '—'}
-            </time>
           </div>
           <h3 className={`mt-2 line-clamp-2 font-semibold leading-snug sm:text-lg ${visualVariant.title}`} style={{ fontFamily: 'var(--font-display)' }}>{post.title}</h3>
           <p className={`mt-2 line-clamp-2 text-sm leading-relaxed ${visualVariant.muted}`}>
